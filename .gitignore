@@ -1,0 +1,6 @@
+.env
+# Never commit credentials or exported n8n credentials
+*credentials*.json
+client_secret*.json
+# macOS
+.DS_Store
