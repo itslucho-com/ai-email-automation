@@ -5,7 +5,9 @@ An n8n workflow reads the support email of a made-up coffee shop, classifies eac
 
 *Laboratorio del video de It's Lucho sobre automatizar el correo con IA de forma segura. La tienda (Acme Coffee), las preguntas frecuentes y los correos son inventados. Úsalo con una cuenta de Gmail de prueba, nunca con tu correo personal.*
 
-- ▶️ It's Lucho on YouTube (Spanish, with an English audio track): https://www.youtube.com/@itslucho_com
+- 🎬 Video: https://www.youtube.com/watch?v=AwsIS-nH-t0 (YouTube, in Spanish)
+- 📖 Written guide: https://www.itslucho.com/writing/ai-email-automation-n8n-gmail/ (English) · https://www.itslucho.com/es/writing/automatizar-correo-ia-n8n-gmail/ (Español)
+- ▶️ It's Lucho on YouTube: https://www.youtube.com/@itslucho_com
 - 🌐 https://www.itslucho.com
 
 ## What it does
